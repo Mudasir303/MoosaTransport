@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+    <title>Dynamic Tour Packages for Kashmir | Moosa Transport</title>
+    <meta name="description"
+        content="Explore detailed itineraries for Kashmir tour packages. From honeymoon specials to adventure trips in Ladakh, customized travel plans with Moosa Transport.">
+    <meta name="keywords"
+        content="Kashmir tour itinerary, Ladakh tour packages, honeymoon packages Kashmir, family trip Kashmir, Moosa Transport packages, Srinagar Gulmarg Pahalgam tour">
+    <meta name="author" content="Moosa Transport">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://moosatransport.com/package-details.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://moosatransport.com/package-details.html">
+    <meta property="og:title" content="Dynamic Tour Packages for Kashmir | Moosa Transport">
+    <meta property="og:description"
+        content="Detailed day-wise itineraries for your dream vacation in Kashmir and Ladakh. Book now with Moosa Transport.">
+    <meta property="og:image" content="https://moosatransport.com/assets/images/banner/banner-1.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://moosatransport.com/package-details.html">
+    <meta property="twitter:title" content="Dynamic Tour Packages for Kashmir | Moosa Transport">
+    <meta property="twitter:description"
+        content="Detailed day-wise itineraries for your dream vacation in Kashmir and Ladakh. Book now with Moosa Transport.">
+    <meta property="twitter:image" content="https://moosatransport.com/assets/images/banner/banner-1.jpg">
+
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <link href="assets/css/fontawesome-all.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/responsive.css" rel="stylesheet">
+    <link href="assets/images/newlogo.png" rel="shortcut icon" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;display=swap" rel="stylesheet">
+
+    <style>
+        .page-title {
+            background-image: url(assets/images/banner/banner-1.jpg);
+            /* Fallback */
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            text-align: center;
+            color: #fff;
+            position: relative;
+        }
+
+        .page-title::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .page-title h1 {
+            position: relative;
+            z-index: 1;
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .itinerary-section {
+            padding: 80px 0;
+        }
+
+        .itinerary-day {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+            border-left: 4px solid #c4001d;
+        }
+
+        .day-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+
+        .day-number {
+            font-size: 18px;
+            font-weight: 700;
+            color: #c4001d;
+            text-transform: uppercase;
+        }
+
+        .day-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #222;
+        }
+
+        .package-meta {
+            margin-bottom: 40px;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .package-meta ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .package-meta li {
+            font-size: 16px;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .package-meta i {
+            color: #c4001d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="page-title" id="pageBanner">
+        <div class="container">
+            <h1 id="pkgTitle">Loading...</h1>
+        </div>
+    </section>
+
+    <section class="itinerary-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="package-meta">
+                        <p id="pkgDesc" style="margin-bottom: 20px; font-size: 1.1em; line-height: 1.6;"></p>
+                        <ul id="pkgInclusions">
+                            <!-- Inclusions loaded here -->
+                        </ul>
+                    </div>
+
+                    <h3 style="margin-bottom: 30px;">Detailed Itinerary</h3>
+                    <div id="itineraryContent">
+                        <!-- Itinerary items loaded here -->
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <!-- Booking Sidebar -->
+                    <div class="booking-box"
+                        style="padding: 30px; background: #fff; box-shadow: 0 0 20px rgba(0,0,0,0.1); border-radius: 10px; position: sticky; top: 100px;">
+                        <h3 style="margin-bottom: 20px;">Book This Package</h3>
+                        <p>Interested in this tour? Fill out the form below or call us directly.</p>
+                        <a href="tel:+919796666003" class="btn-style-four w-100"
+                            style="margin-bottom: 15px; text-align: center;"><i class="fas fa-phone-alt"></i> Call +91
+                            9796666003</a>
+                        <a href="index.html#booking-form" class="btn-style-four w-100" style="text-align: center;">Go to
+                            Booking Form</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const packages = {
+            "paradise-kashmir": {
+                title: "Paradise Kashmir (5N/6D)",
+                description: "Immerse yourself in the timeless beauty of the Kashmir Valley with our Paradise Kashmir package. Moosa Transport invites you to this 6-day journey crafted to show you the jewel-toned lakes, pine-fringed mountains, and floral meadows that make this region a heaven on earth. From the tranquil Shikara rides on Dal Lake to the adrenaline of Gulmarg's slopes and the tranquility of Pahalgam's valleys, every moment is curated by Moosa Transport for your absolute comfort.",
+                inclusions: [
+                    "01 Night stay in a Luxury Hotel in Srinagar (Dal Lake View)",
+                    "03 Nights stay in a Premium Hotel in Srinagar",
+                    "Meal Plan: Breakfast & Dinner included throughout the stay",
+                    "All sightseeing & transfers by Moosa Transport's Private Non-AC Vehicle",
+                    "01 Hour complimentary Shikara Ride on Dal Lake",
+                    "Driver allowances, Tolls, and Parking charges",
+                    "Welcome drink on arrival (Tea/Kahwa)",
+                    "Airport Pick up and Drop",
+                    "24/7 On-Call Support"
+                ],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival in Srinagar - The Jewel in the Crown", details: "Welcome to the summer capital of Jammu & Kashmir, a city that seems to float on the waters of history and beauty. Upon your arrival at Sheikh Ul-Alam International Airport, a professional and friendly representative from Moosa Transport will be waiting to greet you with a warm smile. They will assist you with your luggage and escort you to a sanitized, comfortable vehicle. You will be whisked away to your reserved Luxury Hotel in Srinagar, situated with a breathtaking view of the Zabarwan range or Dal Lake. After a smooth check-in process and some time to freshen up, Moosa Transport arranges for a mesmerizing 1-hour Shikara ride on the famous Dal Lake. Glide peacefully through the calm waters, witnessing the vibrant floating gardens, local vendors selling flowers on boats, and the golden hues of the setting sun reflecting off the water. As dusk falls, return to your hotel where a delicious, hot dinner awaits you. Trust Moosa Transport to start your journey on a truly high note." },
+                    { day: "Day 2", title: "Srinagar to Pahalgam - The Valley of Shepherds", details: "Wake up to a fresh morning and enjoy a hearty breakfast at your hotel. Today, your Moosa Transport pilot (driver/guide) will take you on a scenic 3-4 hour drive to Pahalgam, popularly known as the Valley of Shepherds. The journey itself is an experience to cherish, winding through vast pine forests and the famous saffron fields of Pampore. En route, we will make a stop at the saffron fields where you can see the purple blossoms in season and buy the world's best saffron. We will also visit the historic Avantipura Ruins, remnants of 9th-century temples dedicated to Lord Vishnu. Upon reaching Pahalgam, you will check into your hotel. Moosa Transport recommends spending your evening taking a leisurely stroll along the banks of the rushing Lidder River, listening to the soothing sound of the water against the rocks. Enjoy a peaceful overnight stay and dinner at your Pahalgam hotel." },
+                    { day: "Day 3", title: "Srinagar to Gulmarg - The Meadow of Flowers", details: "After a delicious breakfast, join Moosa Transport for a full-day excursion to Gulmarg, a premier hill station nestled in the Pir Panjal range. Gulmarg, meaning 'Meadow of Flowers', is famous globally for its world's highest golf course and the exhilarating Gondola Cable Car Ride. Moosa Transport will drive you to the base station, assisting with tickets if needed. You can ride the cable car up to Phase 1 (Kungdoor) or Phase 2 (Apharwat Peak) to touch the eternal snow and enjoy panoramic views of the Himalayas. Whether you choose to try skiing, go for a sled ride, or simply sip hot kahwa amidst the snow, the experience is magical. Your driver will be waiting to take you back to Srinagar in the evening, ensuring you are comfortable after a day of adventure. Enjoy dinner and an overnight stay at your hotel in Srinagar." },
+                    { day: "Day 4", title: "Srinagar Local Sightseeing - Mughal Grandeur", details: "Today is dedicated to exploring the rich heritage and royal gardens of Srinagar. After breakfast, Moosa Transport brings you to the famous Mughal Gardens, built by emperors who loved this valley. We will visit Nishat Bagh (The Garden of Bliss) with its terraced lawns and fountains, followed by Shalimar Bagh (The Abode of Love), known for its 'chini khanas' or arched niches behind garden waterfalls. We also visit the Cheshma Shahi (Royal Spring), famous for its refreshing spring water, and the Pari Mahal (Palace of Fairies) which offers stunning top-down views of the city. In the evening, our driver will take you to the Shankaracharya Temple, perched atop a hill, offering spiritual solace and a bird's-eye view of Srinagar. Moosa Transport ensures you see the very best of the city before returning you to your hotel for dinner and rest." },
+                    { day: "Day 5", title: "Sonamarg Day Trip - The Meadow of Gold", details: "Prepare for a breathtaking drive today as Moosa Transport takes you to Sonamarg, the 'Meadow of Gold' (approx. 2.5 hours drive). The route hugs the Sindh River and passes through countryside villages, offering views that will keep your camera busy. In Sonamarg, you will be surrounded by imposing glaciers and peaks. You can visit the Thajiwas Glacier, which remains covered in snow all year round. It's a perfect spot for photography, a pony ride, or just playing in the snow. The pristine air and the rugged beauty of the mountains are rejuvenating. After a full day of exploration, Moosa Transport's reliable service ensures you return to Srinagar safely in the evening. Relax and enjoy your final dinner of the trip at your hotel in Srinagar." },
+                    { day: "Day 6", title: "Departure - Memories to Cherish", details: "After a final breakfast in the valley, it is time to check out from your hotel. Depending on your flight schedule, Moosa Transport can take you for some last-minute shopping at Polo View or Lal Chowk, where you can buy authentic Kashmiri handicrafts, Pashmina shawls, or dry fruits as souvenirs. Our driver will ensure you are dropped at Sheikh Ul-Alam International Airport well in time for your flight, marking the end of your beautiful Kashmir journey with Moosa Transport. We bid you farewell with fond memories and hope to serve you again soon!" }
+                ]
+            },
+            "heaven-on-earth": {
+                title: "Heaven On Earth (6N/7D)",
+                description: "Experience the ultimate week-long getaway with Moosa Transport. This comprehensive package ensures you don't just see the sights but live the experience. Stay overnight in the prime locations of Gulmarg and Pahalgam to wake up to misty mountains and river songs.",
+                inclusions: [
+                    "01 Night stay in Luxury Hotel, Srinagar",
+                    "01 Night stay in Gulmarg",
+                    "01 Night stay in Pahalgam",
+                    "03 Nights stay in Srinagar",
+                    "Daily Breakfast & Dinner",
+                    "Moosa Transport Private Vehicle for all transfers",
+                    "Complimentary Shikara Ride"
+                ],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival & Srinagar Experience", details: "Your royal journey begins the moment you step out of Srinagar Airport. Look for the Moosa Transport placard, a sign of the seamless service awaiting you. Our dedicated representative will heartily welcome you and manage your transfer to a premium luxury hotel selected for its breathtaking views of the Zabarwan mountains. After a smooth check-in, take some time to freshen up and relax in your cozy room. The afternoon is yours to spend at leisure; perhaps enjoy a pleasant walk along the Boulevard road, feeling the cool breeze. In the evening, we treat you to a complimentary, relaxing Shikara ride on the iconic Dal Lake. Let the gentle motion of the boat and the golden sunset over the water wash away your travel fatigue. You will return to your hotel for a delicious, hot dinner and a comfortable overnight stay." },
+                    { day: "Day 2", title: "Srinagar to Pahalgam - Saffron & Pine", details: "Start your day with a scenic drive towards Pahalgam with Moosa Transport today. As we leave the city, we pass through the famous saffron fields of Pampore—one of the few places on earth where high-quality saffron grows. We also stop at Sangam, known for its cricket bat factories where you can see bats being carved from Kashmir Willow; a perfect souvenir for sports fans. Upon arriving in Pahalgam, you will check into your pre-booked riverside hotel. The rest of the evening is free for you to explore the local market or simply sit by the pristine Lidder River and enjoy nature's symphony. Overnight stay and a sumptuous dinner will be provided at your hotel in Pahalgam." },
+                    { day: "Day 3", title: "Pahalgam to Gulmarg - Floral Meadows", details: "Wake up to the scent of pine and fresh mountain air. After a wholesome breakfast, we check out and proceed towards Gulmarg, the 'Meadow of Flowers'. Moosa Transport ensures a comfortable, scenic drive through the picturesque Tangmarg road, lined with tall fir trees that look like they touch the sky. Upon arrival in Gulmarg, check into your hotel. You have the rest of the day to explore this winter wonderland. You can take a leisurely walk around the world-famous golf course, visit the heritage St. Mary's Church, or simply admire the snow-capped mountain peaks from your window. Dinner and overnight comfort await you at your Gulmarg hotel." },
+                    { day: "Day 4", title: "Gulmarg to Srinagar - Alpine Adventures", details: "The morning is reserved for the absolute highlight of Gulmarg—the famous Gondola ride (cable car). It is one of the highest cable cars in the world and takes you up to Apharwat Peak, offering mesmerizing, panoramic views of the Himalayas. You can play in the snow, try your hand at skiing, or just soak in the views of Nanga Parbat. In the afternoon, your Moosa Transport driver will meet you to transfer you back to Srinagar. Enjoy the drive back down the mountain. Check in to your hotel and relax after the day's excitement. A warm dinner and cozy bed await you in Srinagar." },
+                    { day: "Day 5", title: "Sonamarg Excursion - The Golden Meadow", details: "Today, we embark on a full-day excursion to Sonamarg, also known as the Meadow of Gold. The drive along the bubbling Sindh River is mesmerizing, with waterfalls and craggy peaks lining the route. Once in Sonamarg, Moosa Transport guides you to the main attractions. You can visit the Thajiwas Glacier, easily accessible by a short hike or a local pony ride, or simply relax in the lush meadows if traveling in summer. It is a nature lover's paradise and a photographer's dream. We return to Srinagar in the evening for dinner and an overnight stay at your hotel." },
+                    { day: "Day 6", title: "Srinagar City Tour - Gardens & History", details: "Dive into the deep history of the valley today. Moosa Transport guides you to the famous Mughal Gardens—Nishat (Garden of Joy), Shalimar (Abode of Love), and Chashme Shahi (Royal Spring)—each a masterpiece of Persian horticulture and design. We also visit the Shankaracharya Temple, an ancient site atop a hill offering spiritual vibes and a panoramic view of the entire city and lake. In the evening, we take you to the old city to see the architectural marvel of Jamia Masjid and explore the bustling markets of Lal Chowk for some souvenir shopping. Overnight stay in Srinagar." },
+                    { day: "Day 7", title: "Departure - Until We Meet Again", details: "After a memorable week exploring the paradise on earth, it is time to say goodbye. After breakfast, Moosa Transport will drive you to the airport for your onward journey. We ensure you reach on time, carrying with you a heart full of beautiful memories and a promise to return. We look forward to hosting you again soon! Safe travels!" }
+                ]
+            },
+            "exclusive-kashmir": {
+                title: "Exclusive Kashmir (7N/8D)",
+                description: "Relax, rejuvenate, and rejoice with Moosa Transport's Exclusive Kashmir tour. This 8-day itinerary is paced perfectly for those who want to soak in the beauty without the rush.",
+                inclusions: ["1 Night Luxury Hotel Srinagar", "2 Nights Pahalgam", "1 Night Gulmarg", "3 Nights Srinagar", "Daily Breakfast & Dinner", "Exclusive Moosa Transport Vehicle"],
+                itinerary: [
+                    { day: "Day 1", title: "Welcome to Srinagar", details: "Your exclusive journey begins the moment you land at Srinagar Airport, where you are greeted by a professional Moosa Transport chauffeur. You will be transferred in a private, sanitized vehicle to your luxury hotel in Srinagar. Enjoy a traditional welcome drink of Kahwa and settle into your plush room. In the evening, immerse yourself in the local culture with a private Shikara ride on Dal Lake, watching the life on the lake unfold as the sun sets. Bubbling hookahs and floating markets add to the charm. Return to your hotel for a sumptuous dinner and overnight stay." },
+                    { day: "Day 2", title: "Srinagar to Pahalgam", details: "After a delicious breakfast, we set off for a scenic drive to Pahalgam, known as the Valley of Shepherds. En route, we visit the expansive saffron fields of Pampore and the majestic Avantipura Ruins, offering a glimpse into the region's ancient architectural past. Moosa Transport's driver ensures plenty of photo stops at the most scenic points along the highway. Arrive in Pahalgam and check into your hotel. Spend the evening relaxing by the riverside, letting the sound of the water relax your mind and soul. Dinner and overnight stay at Pahalgam." },
+                    { day: "Day 3", title: "Pahalgam Exploration", details: "Today is a full day dedicated to exploring the breathtaking beauty of Pahalgam. You have the option to hire a local pony to visit Baisaran Valley, often called 'Mini Switzerland' for its rolling green meadows and dark pine forests. Alternatively, you can hire a local union cab to visit the stunning Aru Valley and Betaab Valley (named after the Bollywood movie 'Betaab'). Moosa Transport will facilitate your day and guide you on the best options available. Return to your hotel in the evening to warm up with a cozy dinner and rest." },
+                    { day: "Day 4", title: "Pahalgam to Gulmarg", details: "We depart for Gulmarg today with Moosa Transport. The drive offers changing landscapes, moving from river valleys to high-altitude pine forests. Gulmarg is a skier's paradise in winter and a golfer's dream in summer. Upon arrival, check into your hotel. Enjoy the crisp mountain air and take a walk around the beautifully maintained golf course, one of the highest in the world. The stunning views of the peaks will leave you spellbound. Overnight stay and dinner at your hotel in Gulmarg." },
+                    { day: "Day 5", title: "Gulmarg to Srinagar", details: "The morning is reserved for the exhilarating Gondola ride, which takes you to majestic heights close to the Apharwat peak. Whether it's playing in the snow, taking photos, or simply enjoying the view of Nanga Parbat, the experience is unforgettable. In the afternoon, we drive back to Srinagar with Moosa Transport. Check into your hotel and enjoy a relaxed evening. You might want to visit a local cafe or just relax at the hotel. Dinner and overnight stay in Srinagar." },
+                    { day: "Day 6", title: "Sonamarg Day Trip", details: "Join us for a day excursion to Sonamarg, the Meadow of Gold. Moosa Transport takes you to the base of the Thajiwas Glacier. The contrast of green meadows and white glaciers against the blue sky is stark and beautiful. You can enjoy a pony ride up the slope or sit by the banks of the Sindh river. It is a perfect spot for nature photography and peace. We return to Srinagar in the evening for dinner and overnight stay." },
+                    { day: "Day 7", title: "Srinagar Heritage & Shopping", details: "Today, we dive into the spiritual and cultural side of Kashmir. We visit the holy Shankaracharya Temple for blessings and panoramic views of the city. We then proceed to the Mughal Gardens, exploring the terraced lawns of Nishat and Shalimar. In the evening, Moosa Transport can take you to the local markets like Polo View or Residency Road to shop for authentic pashmina, papier-mâché, and walnut wood handicrafts. Enjoy your final celebratory dinner in Kashmir at your hotel." },
+                    { day: "Day 8", title: "Farewell", details: "As your trip comes to an end, Moosa Transport transfers you to Srinagar airport for your departure flight. We bid you goodbye with a promise of excellent service whenever you choose to visit the valley again. Take home memories that will last a lifetime." }
+                ]
+            },
+            "beautiful-kashmir": {
+                title: "Beautiful Kashmir (7N/8D)",
+                description: "A week of wonders! Explore the hidden gems and popular spots of Kashmir with Moosa Transport. Perfect for families and groups.",
+                inclusions: ["1 Night Luxury Hotel Srinagar", "2 Nights Pahalgam", "1 Night Gulmarg", "3 Nights Srinagar", "Meals included", "Moosa Transport Transfers"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival", details: "Welcome to Srinagar! Moosa Transport transfers you comfortably from the airport to your hotel. Following check-in, enjoy the rest of the day at leisure. You might want to take a walk along the scenic Boulevard Road, watching the reflection of city lights on the lake. Dinner and overnight stay at the hotel." },
+                    { day: "Day 2", title: "Pahalgam Transfer", details: "We head to Pahalgam today with Moosa Transport. Enjoy the scenic drive past saffron fields and apple orchards. Upon arrival, check into your hotel and relax by the Lidder River. The sound of the river and the fresh pine scent create a perfect atmosphere for relaxation. Overnight stay in Pahalgam." },
+                    { day: "Day 3", title: "Pahalgam Explore", details: "A full day dedicated to Pahalgam. This location is ideal for visiting Chandanwari (starting point of Amarnath Yatra), Betaab Valley (famous film shooting location), and Aru Valley. You can enjoy the lush green meadows and snow-capped peaks. Moosa Transport ensures your logistics are handled smoothly. Overnight stay in Pahalgam." },
+                    { day: "Day 4", title: "Gulmarg Transfer", details: "Drive to Gulmarg, a true winter wonderland. Moosa Transport ensures a safe journey through the winding mountain roads. Check into your hotel and enjoy the stunning views of the Apharwat peak from your window. The evening is free for leisure. Overnight stay in Gulmarg." },
+                    { day: "Day 5", title: "Srinagar Transfer", details: "Enjoy a morning Gondola ride in Gulmarg, soaring above the pine trees. In the afternoon, we drive back to Srinagar with Moosa Transport. Check into your hotel and relax. If time permits, we can visit a local handicraft center. Overnight stay in Srinagar." },
+                    { day: "Day 6", title: "Local Sightseeing", details: "Today we visit the famous Nishat, Shalimar, and Cheshma Shahi gardens, showcasing the brilliance of Mughal architecture. Moosa Transport also takes you to the Hazratbal Shrine, a pristine white mosque on the banks of Dal Lake. Enjoy an evening Shikara ride. Overnight stay in Srinagar." },
+                    { day: "Day 7", title: "Sonamarg Day Trip", details: "Excursion to Sonamarg. Enjoy the glaciers and river streams. It is a perfect spot for a family picnic or for children to play in the snow (in season). Return to Srinagar with Moosa Transport in the evening. Overnight stay." },
+                    { day: "Day 8", title: "Departure", details: "After breakfast, Moosa Transport transfers you to Srinagar Airport. We ensure you leave with happy memories and reach in time for your flight home." }
+                ]
+            },
+            "incredible-kashmir": {
+                title: "Incredible Kashmir (6N/7D)",
+                description: "Discover why Kashmir is called the Switzerland of India. An incredible journey through mountains, lakes, and gardens with Moosa Transport.",
+                inclusions: ["1 Night Luxury Hotel Srinagar", "1 Night Gulmarg", "1 Night Pahalgam", "3 Nights Srinagar", "MAPAI Plan"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival", details: "Arrive in Srinagar. Moosa Transport receives you warmly and transfers you to your hotel. In the evening, enjoy a Shikara ride on Dal Lake, a quintessential Kashmiri experience. Dinner and overnight stay at the hotel." },
+                    { day: "Day 2", title: "To Gulmarg", details: "Drive to Gulmarg with Moosa Transport through the beautiful Tangmarg road. Enjoy the world-famous cable car ride (Gondola) and indulge in snow activities like skiing or sledding. Overnight stay in the comfort of your Gulmarg hotel." },
+                    { day: "Day 3", title: "To Pahalgam", details: "Proceed to Pahalgam. En route, we explore the saffron fields and the cricket bat factories. Check into your hotel and enjoy a wonderful evening by the river Lidder. Overnight stay in Pahalgam." },
+                    { day: "Day 4", title: "To Srinagar", details: "Spend the morning exploring the meadows of Pahalgam. In the afternoon, start your drive back to Srinagar with Moosa Transport. Check into your hotel and relax. Overnight stay in Srinagar." },
+                    { day: "Day 5", title: "Sonamarg Trip", details: "A day trip to Sonamarg to witness the Thajiwas Glacier. Pony rides are available to take you up to the snow. The scenery is rugged and dramatic. Return to Srinagar with Moosa Transport. Overnight stay." },
+                    { day: "Day 6", title: "City Tour", details: "A full day of sightseeing, visiting the Mughal Gardens (Nishat, Shalimar) and the Shankaracharya Temple. Moosa Transport ensures you don't miss any highlights of the city. Overnight stay in Srinagar." },
+                    { day: "Day 7", title: "Departure", details: "Timely transfer to the airport by Moosa Transport. We bid you a fond farewell as you board your flight back home." }
+                ]
+            },
+            "basic-kashmir": {
+                title: "Basic Kashmir (4N/5D)",
+                description: "Short on time? Our Basic Kashmir package by Moosa Transport covers the absolute must-visits in 5 days.",
+                inclusions: ["1 Night Luxury Hotel Srinagar", "3 Nights Srinagar Hotel", "Breakfast + Dinner", "All Transfers by Moosa Transport"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival", details: "Pick up from Srinagar Airport by Moosa Transport. Transfer to your Hotel. Enjoy an evening complimentary Shikara ride on Dal Lake to watch the sunset. Overnight stay at the hotel." },
+                    { day: "Day 2", title: "Mughal Gardens", details: "Visit the famous gardens of Srinagar - Nishat, Shalimar, and Chashme Shahi, along with the Shankaracharya Temple. Moosa Transport takes you through the history and floral beauty of these sites. Overnight stay in Srinagar." },
+                    { day: "Day 3", title: "Gulmarg Day Trip", details: "Full day excursion to Gulmarg. Experience the thrill of the Gondola ride and visit snow points. Your Moosa Transport driver waits for you while you enjoy the mountain. Return to Srinagar in the evening. Overnight stay." },
+                    { day: "Day 4", title: "Pahalgam Day Trip", details: "Day trip to Pahalgam via the Saffron fields. Visit the Lidder river banks and enjoy the pine forest views. Return to Srinagar with Moosa Transport by evening. Overnight stay." },
+                    { day: "Day 5", title: "Departure", details: "Breakfast at the hotel. Moosa Transport drops you at the airport for your return flight, wrapping up a quick but memorable trip." }
+                ]
+            },
+            "gulmarg-scenic": {
+                title: "Gulmarg Scenic (2N/3D)",
+                description: "A perfect weekend getaway focused on the snow and slopes of Gulmarg, organized by Moosa Transport.",
+                inclusions: ["Moosa Transport Cab service", "2 Nights Hotel Stay", "Sightseeing", "Food"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival & Gulmarg", details: "Upon arrival at Srinagar Airport, you will be met by our representative. Moosa Transport will transfer you directly to Gulmarg, a drive that takes you through pine-covered mountains and twisting roads. Upon arrival, check into your hotel. Spend the rest of the day enjoying the snowy surroundings, making snowmen, or simply breathing in the fresh mountain air. Overnight stay and dinner in Gulmarg." },
+                    { day: "Day 2", title: "Gulmarg to Srinagar", details: "The morning is yours to explore Gulmarg. You can opt for the famous Gondola ride to see the world from the top, or try skiing on the slopes. In the afternoon, Moosa Transport will transfer you back to Srinagar. Check into your hotel and in the evening, enjoy a relaxing Shikara ride on Dal Lake. Overnight stay in Srinagar." },
+                    { day: "Day 3", title: "Departure", details: "Enjoy breakfast at the hotel. If time permits, we can take you for some morning sightseeing or shopping for local handicrafts. Moosa Transport will then transfer you to the airport in time for your flight home." }
+                ]
+            },
+            "joyous-kashmir": {
+                title: "Joyous Kashmir (3N/4D)",
+                description: "Experience the joy of the valley in a compact 4-day tour with Moosa Transport.",
+                inclusions: ["Moosa Transport Cab Included", "Hotel Stay", "Sightseeing", "Food"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival Srinagar", details: "Welcome to the beautiful valley of Kashmir. Moosa Transport will pick you up from the airport and transfer you to your hotel. After freshening up, we will visit the famous Mughal Gardens—Nishat and Shalimar—in the afternoon. Walk among the fountains and flowers that enchanted emperors. Overnight stay in Srinagar." },
+                    { day: "Day 2", title: "Gulmarg Day Trip", details: "After breakfast, we head for a day trip to Gulmarg with Moosa Transport. Known for its ski resort and the world's highest golf course, Gulmarg offers stunning landscapes. You can ride the Gondola, go for a pony ride, or partake in adventure activities like snow biking. Return to Srinagar in the evening for overnight stay." },
+                    { day: "Day 3", title: "Pahalgam Day Trip", details: "Today we take a day trip to Pahalgam. En route, we visit the saffron fields of Pampore. Pahalgam offers beautiful photography spots along the Lidder river. You can visit mini-Switzerland on a pony. Return to Srinagar with Moosa Transport by evening. Overnight stay." },
+                    { day: "Day 4", title: "Departure", details: "After breakfast, it is time to say goodbye. Transfer to the airport by Moosa Transport. We ensure you reach on time for your flight. Safe travels!" }
+                ]
+            },
+            "pleasurable-kashmir": {
+                title: "Pleasurable Kashmir (4N/5D)",
+                description: "A balanced itinerary covering the golden triangle of Kashmir tourism with Moosa Transport.",
+                inclusions: ["Moosa Transport Cab Included", "Hotel Stay", "Sightseeing", "Food"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival", details: "On your arrival in Srinagar, our Moosa Transport representative will be there to greet you. You will be transferred to your hotel. Spend the afternoon relaxing and acclimatizing to the weather. In the evening, enjoy a complimentary Shikara ride on Dal Lake. Overnight stay at the hotel." },
+                    { day: "Day 2", title: "Sonamarg", details: "Today we go for a day excursion to Sonamarg (Meadow of Gold). The drive is scenic and beautiful. In Sonamarg, enjoy the view of glaciers and the winding Sindh river. You can hire ponies to visit the Thajiwas Glacier. Return to Srinagar with Moosa Transport in the evening. Overnight stay." },
+                    { day: "Day 3", title: "Gulmarg", details: "Travel to Gulmarg for a day of fun in the snow. The Gondola ride is a must-do here, offering views of the highest peaks. You can also visit the Rani Temple and the Golf Course. Return to Srinagar with Moosa Transport in the evening. Overnight stay." },
+                    { day: "Day 4", title: "Pahalgam", details: "Today we visit Pahalgam, the Valley of Shepherds. Enjoy the soothing sound of the Lidder river and the sight of pine forests. Ideally, visit Aru and Betaab valleys. Return to Srinagar with Moosa Transport. Overnight stay." },
+                    { day: "Day 5", title: "Departure", details: "Checkout from the hotel after breakfast. Moosa Transport will transfer you to the airport. We hope you had a pleasurable tour with us." }
+                ]
+            },
+            "explore-kashmir": {
+                title: "Explore Kashmir (5N/6D)",
+                description: "For the explorers at heart. See more, do more with Moosa Transport.",
+                inclusions: ["Moosa Transport Cab Included", "Hotel Stay", "Sightseeing", "Food"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival", details: "Moosa Transport welcomes you at Srinagar Airport. We will transfer you to your hotel. Spend the evening at leisure, perhaps walking along the banks of Dal Lake and soaking in the views. Dinner and overnight stay." },
+                    { day: "Day 2", title: "Sonamarg", details: "We take a full day tour to Sonamarg today. Explore the Thajiwas Glacier and the beautiful meadows. It is a great place to see snow even in summer. Moosa Transport ensures a smooth ride. Return to Srinagar. Overnight stay." },
+                    { day: "Day 3", title: "Pahalgam", details: "Full day tour to Pahalgam. You can visit the beautiful Aru and Betaab valleys (local union cab required for internal transport). Your Moosa Transport driver will wait for you. Enjoy the nature and river. Return to Srinagar. Overnight stay." },
+                    { day: "Day 4", title: "Gulmarg", details: "Full day tour to Gulmarg. Enjoy the world's highest cable car and play in the snow. It is a favorite destination for tourists. Moosa Transport brings you back to Srinagar in the evening. Overnight stay." },
+                    { day: "Day 5", title: "Srinagar Local", details: "Today we visit the Shankarcharya Temple for spiritual vibes. Then we visit Nishat Bagh and Shalimar Bagh, the famous Mughal Gardens. Enjoy shopping for local crafts in the evening. Overnight stay." },
+                    { day: "Day 6", title: "Departure", details: "After breakfast, transfer to airport by Moosa Transport. We hope you had a wonderful time exploring Kashmir. Have a safe flight back home." }
+                ]
+            },
+            "visit-paradise": {
+                title: "Visit Paradise (6N/7D)",
+                description: "Includes the offbeat destination of Doodhpathri along with the classics. Let Moosa Transport guide you.",
+                inclusions: ["Moosa Transport Cab Included", "Hotel Stay", "Sightseeing", "Food", "Doodhpathri Trip"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival", details: "Arrival at Srinagar Airport. Moosa Transport will transfer you to your hotel. Enjoy a welcome drink. In the evening, take a relaxing Shikara ride on the lake. Overnight stay at the hotel." },
+                    { day: "Day 2", title: "Sonamarg", details: "Day Trip to Sonamarg. Enjoy the vast meadows and glaciers. It is a stunning drive through the countryside. Return to Srinagar with Moosa Transport. Overnight stay." },
+                    { day: "Day 3", title: "Pahalgam", details: "Day Trip to Pahalgam. Scenic drive past saffron fields and ruins. Explore the valley and the river banks. Return to Srinagar with Moosa Transport. Overnight stay." },
+                    { day: "Day 4", title: "Gulmarg", details: "Day Trip to Gulmarg. Enjoy snow activities and views of the Apharwat peak. Don't miss the Gondola ride. Return to Srinagar with Moosa Transport. Overnight stay." },
+                    { day: "Day 5", title: "Doodhpathri", details: "Excursion to Doodhpathri (Valley of Milk). It is a lush green meadow with a river flowing through it, known for its pristine beauty and less crowds. It is a hidden gem. Return to Srinagar with Moosa Transport. Overnight stay." },
+                    { day: "Day 6", title: "Local", details: "Srinagar local sightseeing. We visit the Mughal Gardens and take a Heritage tour of the old city. Enjoy shopping in the local markets for souvenirs. Overnight stay." },
+                    { day: "Day 7", title: "Departure", details: "Moosa Transport drops you at the airport for your onward journey. Farewell." }
+                ]
+            },
+            "ladakh-4n": {
+                title: "Ladakh Special (4N/5D)",
+                description: "A thrilling short trip to Leh-Ladakh with Moosa Transport. Witness the barren beauty and high passes.",
+                inclusions: ["Moosa Transport Private Cab", "Standard Hotel", "Inner Line Permits", "Breakfast & Dinner"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival in Leh", details: "Arrive at Kushok Bakula Rimpochee Airport, one of the highest airports in the world. Moosa Transport transfers you to your hotel. A full day of rest is mandatory for acclimatization to the high altitude. Drink plenty of water. Overnight in Leh." },
+                    { day: "Day 2", title: "Leh Local Sightseeing", details: "After breakfast, we visit the Hall of Fame, Magnetic Hill, Gurudwara Pathar Sahib, and the Sangam of Indus and Zanskar rivers. Moosa Transport ensures a comfortable tour. Overnight in Leh." },
+                    { day: "Day 3", title: "Leh to Nubra Valley", details: "Drive via Khardung La (one of the highest motorable roads in the world). Visit the ancient Diskit Monastery and marvel at the white Hunder Sand Dunes. Enjoy a double-hump camel ride. Overnight in Camp at Nubra." },
+                    { day: "Day 4", title: "Nubra to Pangong to Leh", details: "Drive to Pangong Lake via the Shyok river route. Witness the changing colors of the iconic lake from blue to green. It is a sight to behold. Drive back to Leh by evening with Moosa Transport. Overnight in Leh." },
+                    { day: "Day 5", title: "Departure", details: "Early morning transfer to Leh Airport by Moosa Transport. Fly out with stunning views of the Himalayas. Tour ends." }
+                ]
+            },
+            "ladakh-5n": {
+                title: "Ladakh Explorer (5N/6D)",
+                description: "An extended adventure in the land of Lamas with Moosa Transport. Explore Ancient Monasteries and Blue Lakes.",
+                inclusions: ["Moosa Transport Private Cab", "Hotel/Camp Stay", "Permits", "Food"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival Leh", details: "Arrival at Leh Airport. Transfer to hotel by Moosa Transport. Rest day for acclimatization is crucial for your health. Take it easy today. Overnight in Leh." },
+                    { day: "Day 2", title: "Leh Sightseeing", details: "Visit Shanti Stupa for a panoramic view of Leh, Leh Palace, and the Hall of Fame. In the evening, explore the Leh market for Tibetan handicrafts. Overnight in Leh." },
+                    { day: "Day 3", title: "Leh to Nubra", details: "Drive across the mighty Khardung La Pass to Nubra Valley. Visit the cold desert sand dunes and enjoy the unique landscape. Overnight stay in a camp or hotel in Nubra." },
+                    { day: "Day 4", title: "Nubra to Pangong", details: "Travel along the Shyok River to Pangong Tso. The journey is as beautiful as the destination, with the river flowing beside you. Overnight stay in a camp near the lake, under the stars." },
+                    { day: "Day 5", title: "Pangong to Leh", details: "Witness the mesmerizing sunrise over the lake. Drive back to Leh via Chang La Pass. Visit Thiksey Monastery en route, which resembles the Potala Palace. Overnight in Leh." },
+                    { day: "Day 6", title: "Departure", details: "Moosa Transport transfers you to the airport. Departure with fond memories of the land of high passes." }
+                ]
+            },
+            "ladakh-6n": {
+                title: "Ladakh Grand (6N/7D)",
+                description: "The ultimate Ladakh road trip with Moosa Transport. Includes Turtuk, the northernmost village of India.",
+                inclusions: ["Moosa Transport SUV Cab", "Premium Hotels/Camps", "All Permits", "Breakfast & Dinner"],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival Leh", details: "Pick up from the airport and transfer to hotel by Moosa Transport. Complete rest for acclimatization is advised. Overnight in Leh." },
+                    { day: "Day 2", title: "Local Sightseeing", details: "Visit Magnetic Hill where gravity seems to fail, the Sangam confluence, and Spituk Monastery. Moosa Transport ensures you see the best spots. Overnight in Leh." },
+                    { day: "Day 3", title: "Leh to Nubra", details: "Drive to Nubra Valley via Khardung La, the gateway to the north. Check into your camp/hotel. Visit the Hunder Sand Dunes for a camel safari. Overnight in Nubra." },
+                    { day: "Day 4", title: "Excursion to Turtuk", details: "Day Excursion to Turtuk, a beautiful village that was part of Pakistan until 1971. Experience the unique Balti culture and see the apricot orchards. Return to Nubra. Overnight in Nubra." },
+                    { day: "Day 5", title: "Nubra to Pangong", details: "Drive from Nubra to Pangong Lake via the Shyok route. Arrive and enjoy the breathtaking views of the lake which stretches into China. Overnight in Camp near the lake." },
+                    { day: "Day 6", title: "Pangong to Leh", details: "Return to Leh via Chang La Pass. Visit the famous 3 Idiots School (Druk White Lotus School) or Shey Palace if time permits. Overnight in Leh." },
+                    { day: "Day 7", title: "Departure", details: "Airport Transfer by Moosa Transport. Goodbye to the mountains. Tour ends." }
+                ]
+            },
+            "honeymoon-special": {
+                title: "Honeymoon Special (5N/6D)",
+                description: "Celebrate your love in the romantic vales of Kashmir with Moosa Transport. We add special touches to make your honeymoon unforgettable.",
+                inclusions: ["Private Moosa Transport Cab", "Honeymoon Suite Decoration", "Candle Light Dinner", "Welcome Cake", "Luxury Hotel Stay", "Shikara Ride"],
+                itinerary: [
+                    { day: "Day 1", title: "Romantic Arrival", details: "Pick up from Airport by Moosa Transport. Traditional welcome at your Luxury Hotel with a special drink. Enjoy a romantic Shikara ride at sunset on Dal Lake, just for the two of you. Overnight stay at the hotel." },
+                    { day: "Day 2", title: "Gulmarg Romance", details: "Drive to Gulmarg with Moosa Transport. Enjoy the Gondola ride hand-in-hand and walk through the snowy landscapes. It is a perfect setting for romance. Return to Srinagar for a cozy dinner. Overnight stay." },
+                    { day: "Day 3", title: "Pahalgam Retreat", details: "Drive to Pahalgam. Check into a riverside hotel arranged by Moosa Transport. In the evening, enjoy a special Candle Light Dinner and a Welcome Cake to celebrate your union. Overnight stay in Pahalgam." },
+                    { day: "Day 4", title: "Leisure in Pahalgam", details: "A relaxed day to enjoy each other's company. Visit Betaab Valley or take a romantic walk through the pine forests. The day is yours to make memories. Overnight stay in Pahalgam." },
+                    { day: "Day 5", title: "Back to Srinagar", details: "Drive back to Srinagar with Moosa Transport. Visit the Nishat Bagh. Evening free for shopping beautiful gifts for each other. Overnight stay in Srinagar Hotel." },
+                    { day: "Day 6", title: "Departure", details: "Transfer to Airport with a special souvenir from Moosa Transport. We wish you a happy married life ahead." }
+                ]
+            },
+            "customized-tour": {
+                title: "Customized Tour",
+                description: "Your Trip, Your Way! Don't see what you're looking for? Let Moosa Transport travel experts design a bespoke itinerary just for you.",
+                inclusions: ["Flexible Vehicle Choice", "Hotel Category of your choice", "Personalized Itinerary", "24/7 Moosa Transport Support"],
+                itinerary: [
+                    { day: "Step 1", title: "Contact Us", details: "Call or WhatsApp Moosa Transport at +91 9796666003. Our team is available 24/7 to discuss your travel dates and preferences." },
+                    { day: "Step 2", title: "Discuss Requirements", details: "Tell us your interests - whether it's adventure, leisure, pilgrimage, or a family trip. Let us know your budget and preferred duration. We listen to you." },
+                    { day: "Step 3", title: "Get Quote", details: "Our experts will craft a unique itinerary tailored just for you and send you a detailed quote within 2 hours. We offer the best rates in the market." },
+                    { day: "Step 4", title: "Book & Enjoy", details: "Confirm your booking with a small advance. Get ready for a hassle-free vacation managed entirely by Moosa Transport. Sit back and relax." }
+                ]
+            }
+        };
+
+        function loadPackageDetails() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const packageId = urlParams.get('package');
+
+            if (packageId && packages[packageId]) {
+                const pkg = packages[packageId];
+                document.getElementById('pkgTitle').innerText = pkg.title;
+                document.getElementById('pkgDesc').innerText = pkg.description;
+                document.title = pkg.title + " - Moosa Transport";
+
+                // Load Inclusions
+                const incList = document.getElementById('pkgInclusions');
+                pkg.inclusions.forEach(inc => {
+                    const li = document.createElement('li');
+                    li.innerHTML = `<i class="fas fa-check-circle"></i> ${inc}`;
+                    incList.appendChild(li);
+                });
+
+                // Load Itinerary
+                const itinContainer = document.getElementById('itineraryContent');
+                pkg.itinerary.forEach(day => {
+                    const dayDiv = document.createElement('div');
+                    dayDiv.className = 'itinerary-day';
+                    dayDiv.innerHTML = `
+                        <div class="day-header">
+                            <span class="day-number">${day.day}</span>
+                        </div>
+                        <h4 class="day-title">${day.title}</h4>
+                        <p>${day.details}</p>
+                    `;
+                    itinContainer.appendChild(dayDiv);
+                });
+            } else {
+                document.getElementById('pkgTitle').innerText = "Package Not Found";
+                document.getElementById('pkgDesc').innerText = "Please select a valid package from our home page.";
+            }
+        }
+
+        window.onload = loadPackageDetails;
+    </script>
+
+</body>
+
+</html>

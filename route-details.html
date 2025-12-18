@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Popular Taxi Routes in Kashmir | Moosa Transport</title>
+    <meta name="description"
+        content="Check detailed taxi route information from Srinagar to Sonmarg, Gulmarg, Pahalgam, and more. Get distance, travel time, and taxi rates for major destinations in Kashmir with Moosa Transport.">
+    <meta name="keywords"
+        content="Srinagar to Sonmarg taxi fare, Srinagar to Gulmarg distance, taxi rates Kashmir, Srinagar to Pahalgam travel time, Moosa Transport routes, best taxi service routes Kashmir">
+    <meta name="author" content="Moosa Transport">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://moosatransport.com/route-details.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://moosatransport.com/route-details.html">
+    <meta property="og:title" content="Popular Taxi Routes in Kashmir | Moosa Transport">
+    <meta property="og:description"
+        content="Plan your road trip in Kashmir. Get details on distances, travel times, and taxi fares for popular routes like Srinagar to Gulmarg, Pahalgam, and Sonmarg.">
+    <meta property="og:image" content="https://moosatransport.com/assets/images/banner/banner-1.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://moosatransport.com/route-details.html">
+    <meta property="twitter:title" content="Popular Taxi Routes in Kashmir | Moosa Transport">
+    <meta property="twitter:description"
+        content="Plan your road trip in Kashmir. Get details on distances, travel times, and taxi fares for popular routes like Srinagar to Gulmarg, Pahalgam, and Sonmarg.">
+    <meta property="twitter:image" content="https://moosatransport.com/assets/images/banner/banner-1.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap & Icons -->
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        /* ======================================================
+   ROUTE DETAILS + VEHICLE CARDS — PREMIUM RED THEME
+====================================================== */
+
+        /* Page Section */
+        .route-top {
+            padding-top: 140px;
+            padding-bottom: 70px;
+            background: #ffffff;
+        }
+
+        /* Main Titles */
+        #route-title {
+            font-size: 42px;
+            font-weight: 900;
+            color: #111;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        #route-desc {
+            font-size: 18px;
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 40px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Section Divider */
+        .section-divider {
+            width: 120px;
+            height: 6px;
+            background: #c4001d;
+            border-radius: 6px;
+            margin: 0 auto 45px;
+        }
+
+        /* CTA Banner */
+        .route-banner {
+            background: linear-gradient(90deg, #c4001d, #8e0016);
+            padding: 45px 28px;
+            text-align: center;
+            border-radius: 30px;
+            color: #fff;
+            max-width: 750px;
+            margin: 40px auto 80px;
+            box-shadow: 0 18px 55px rgba(196, 0, 29, 0.28);
+        }
+
+        .route-banner h3 {
+            font-size: 26px;
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .route-banner a {
+            background: #fff;
+            color: #c4001d !important;
+            padding: 14px 42px;
+            border-radius: 40px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: .35s ease;
+            font-size: 15px;
+            display: inline-block;
+        }
+
+        .route-banner a:hover {
+            background: #000;
+            color: #fff !important;
+            transform: translateY(-4px);
+        }
+
+        /* Section Heading */
+        .section-vehicle-heading {
+            font-size: 30px;
+            font-weight: 900;
+            text-align: center;
+            color: #111;
+            margin-bottom: 35px;
+        }
+
+        /* =====================
+   VEHICLE CARD DESIGN
+===================== */
+        .vehicle-card {
+            background: #fff;
+            border: 1px solid #ececec;
+            border-radius: 18px;
+            padding: 26px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+            transition: .35s ease;
+        }
+
+        .vehicle-card:hover {
+            transform: translateY(-10px);
+            border-color: #c4001d;
+            box-shadow: 0 18px 55px rgba(196, 0, 29, 0.22);
+        }
+
+        /* Card Image */
+        .vehicle-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 14px;
+            margin-bottom: 18px;
+            transition: .35s ease;
+        }
+
+        .vehicle-card:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Titles inside card */
+        .vehicle-card h5 {
+            font-size: 22px;
+            font-weight: 900;
+            color: #111;
+            margin-bottom: 6px;
+        }
+
+        .vehicle-card p {
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        /* Features */
+        .vehicle-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 18px;
+            text-align: center;
+        }
+
+        .vehicle-card ul li {
+            font-size: 14px;
+            margin: 6px 0;
+            color: #333;
+        }
+
+        /* Price */
+        .price-text {
+            font-size: 18px;
+            font-weight: 900;
+            color: #c4001d;
+            background: #f8f8f8;
+            padding: 8px 18px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-bottom: 18px;
+        }
+
+        /* WhatsApp Button (Red Theme Harmony) */
+        .book-btn {
+            width: 100%;
+            padding: 12px 0;
+            background: #25D366;
+            border-radius: 10px;
+            color: #fff !important;
+            font-size: 15px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: .7px;
+            transition: .35s ease;
+            border: none;
+        }
+
+        .book-btn:hover {
+            background: #1ebe5d;
+            transform: translateY(-4px);
+        }
+
+        /* =====================
+   Responsive
+===================== */
+        @media(max-width: 768px) {
+            #route-title {
+                font-size: 34px;
+            }
+
+            .route-banner {
+                margin: 30px auto 60px;
+            }
+        }
+
+        @media(max-width: 576px) {
+            .row.g-4>div {
+                max-width: 95%;
+                margin: 0 auto 28px;
+            }
+        }
+
+        .route-info {
+            background: #ffffff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .route-info h4,
+        .route-info h5 {
+            color: #111827;
+        }
+
+        .route-info p {
+            color: #4b5563;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        .route-info ul {
+            padding-left: 18px;
+            margin-top: 10px;
+        }
+
+        .route-info ul li {
+            color: #374151;
+            font-size: 15px;
+            margin-bottom: 6px;
+            position: relative;
+            list-style: none;
+        }
+
+        .route-info ul li::before {
+            content: "•";
+            position: absolute;
+            left: -12px;
+            color: #06b6d4;
+            /* Tailwind Cyan style bullet */
+            font-weight: bold;
+        }
+
+        /* Title underline style */
+        .route-info h5 {
+            position: relative;
+            padding-bottom: 6px;
+        }
+
+        .route-info h5::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 38px;
+            height: 2px;
+            background: #06b6d4;
+            border-radius: 4px;
+        }
+
+        /* Small hover effect on list */
+        .route-info ul li:hover {
+            color: #000;
+            cursor: pointer;
+        }
+
+        /* =========================
+   ROUTE INFO STYLING
+   ========================= */
+        .route-info {
+            background: #ffffff;
+            padding: 35px 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            transition: 0.3s ease-in-out;
+        }
+
+        .route-info:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Headings */
+        .route-info h4,
+        .route-info h5 {
+            color: #111827;
+            font-weight: 700;
+        }
+
+        .route-info h5 {
+            margin-top: 28px;
+            position: relative;
+            padding-bottom: 6px;
+        }
+
+        .route-info h5::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 40px;
+            height: 3px;
+            background: #f4c430;
+            /* Taxi Yellow line */
+            border-radius: 4px;
+        }
+
+        /* Paragraph */
+        .route-info p {
+            color: #4b5563;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        /* List */
+        .route-info ul {
+            margin-top: 12px;
+            padding-left: 10px;
+        }
+
+        .route-info ul li {
+            color: #374151;
+            font-size: 15px;
+            margin-bottom: 7px;
+            list-style: none;
+            position: relative;
+            padding-left: 18px;
+        }
+
+        .route-info ul li::before {
+            content: "▶";
+            /* Modern arrow instead of bullet */
+            position: absolute;
+            left: 0;
+            color: #f4c430;
+            /* Taxi Yellow bullet */
+            font-size: 12px;
+            top: 2px;
+            transition: 0.3s;
+        }
+
+        .route-info ul li:hover {
+            color: #000;
+        }
+
+        .route-info ul li:hover::before {
+            left: 3px;
+        }
+
+
+        /* Mobile View Adjustments */
+        @media (max-width: 768px) {
+            .route-info {
+                padding: 25px 20px;
+            }
+
+            .route-info p,
+            .route-info ul li {
+                font-size: 14px;
+            }
+        }
+
+        /* =========================
+   TRAVEL OPTIONS GRID
+   ========================= */
+        .travel-options-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .travel-card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .travel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(196, 0, 29, 0.1);
+            border-color: rgba(196, 0, 29, 0.2);
+        }
+
+        .travel-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: #c4001d;
+            /* Brand Red */
+            opacity: 0.8;
+        }
+
+        .travel-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(196, 0, 29, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            color: #c4001d;
+            font-size: 20px;
+        }
+
+        .travel-card h6 {
+            font-weight: 800;
+            font-size: 18px;
+            color: #111;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .travel-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .travel-options-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container pt-5">
+
+        <!-- Route Heading -->
+        <h2 id="route-title" class="text-center fw-bold"></h2>
+        <p id="route-desc" class="text-center mb-4"></p>
+
+        <!-- Banner -->
+        <div class="route-banner">
+            <h3 id="route-banner-text"></h3>
+            <a id="book-whatsapp" href="#" target="_blank">📞 BOOK NOW</a>
+        </div>
+
+        <!-- Route Info Section -->
+        <div class="route-info my-5">
+            <h4 class="fw-bold mb-3">About The Trip</h4>
+            <p id="route-distance" class="mb-2"></p>
+            <p id="route-time" class="mb-2"></p>
+
+            <h5 class="fw-bold mt-4">Top Places to Visit</h5>
+            <ul id="route-places"></ul>
+
+            <h5 class="fw-bold mt-4">Things To Do</h5>
+            <ul id="route-things"></ul>
+
+            <h5 class="fw-bold mt-4">Best Time to Visit</h5>
+            <p id="route-season" class="mb-2"></p>
+
+            <!-- Travel Options -->
+            <div id="travel-options-container" class="mt-4"></div>
+        </div>
+
+
+        <!-- Vehicle Fleet -->
+        <h4 class="fw-bold mb-4">Choose Your Perfect Vehicle</h4>
+
+        <div class="row g-4">
+
+            <!-- Sedan -->
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                <div class="vehicle-card d-flex flex-column h-100">
+                    <img src="assets/images/car-type/etios.jpg" alt="Sedan Cars">
+                    <h5>Sedan Cars</h5>
+                    <p>(Dzire, Etios, Amaze)</p>
+                    <ul>
+                        <li>👥 3 Passengers + Driver</li>
+                        <li>❄ AC & Comfortable</li>
+                        <li>🧳 2–3 Medium Bags</li>
+                    </ul>
+                    <p class="price-text mt-auto" id="sedan-price"></p>
+                    <a class="book-btn" id="book-sedan">📞 Book Sedan</a>
+                </div>
+            </div>
+
+            <!-- SUV -->
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                <div class="vehicle-card d-flex flex-column h-100">
+                    <img src="assets/images/car-type/fortuner.jpg" alt="SUV Cars">
+                    <h5>SUV / MUV</h5>
+                    <p>(Fortuner,Innova, Ertiga, Scorpio)</p>
+                    <ul>
+                        <li>👥 6–7 Passengers + Driver</li>
+                        <li>🧳 Spacious Interior</li>
+                        <li>🌄 Best for Hills</li>
+                    </ul>
+                    <p class="price-text mt-auto" id="suv-price"></p>
+                    <a class="book-btn" id="book-suv">📞 Book SUV</a>
+                </div>
+            </div>
+
+            <!-- Tempo Traveller -->
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                <div class="vehicle-card d-flex flex-column h-100">
+                    <img src="assets/images/taxi/WhatsApp Image 2025-12-10 at 6.43.26 PM.jpeg" alt="Tempo Traveller">
+                    <h5> Tempo Traveller</h5>
+                    <ul>
+                        <li>👥 13-17 Passengers</li>
+                        <li>🧳 Large Space</li>
+                        <li>🎵 Music System</li>
+                    </ul>
+                    <p class="price-text mt-auto" id="tempo-price"></p>
+                    <a class="book-btn" id="book-tempo">📞 Book Tempo</a>
+                </div>
+            </div>
+            <!-- Urbania -->
+
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                <div class="vehicle-card d-flex flex-column h-100">
+                    <img src="assets/images/taxi/urbania.jpg" alt="Tempo Traveller">
+                    <h5>Force Urbania</h5>
+                    <ul>
+                        <li>👥 13–16 Passengers</li>
+                        <li>🧳 Large Space</li>
+                        <li>🎵 Music System</li>
+                    </ul>
+                    <p class="price-text mt-auto" id="urbania-price"></p>
+                    <a class="book-btn" id="book-urbania">📞 Book Urbania</a>
+                </div>
+            </div>
+
+            <!-- Bus -->
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mx-auto">
+                <div class="vehicle-card d-flex flex-column h-100">
+                    <img src="assets/images/taxi/WhatsApp Image 2025-12-10 at 6.44.03 PM.jpeg" alt="Tourist Bus">
+                    <h5>Mini Bus / Tourist Bus</h5>
+                    <ul>
+                        <li>👥 20–35 Passengers</li>
+                        <li>🧳 Extra Large Luggage</li>
+                        <li>❄️ AC Available</li>
+                    </ul>
+                    <p class="price-text mt-auto" id="bus-price"></p>
+                    <a class="book-btn" id="book-bus">📞 Book Bus</a>
+                </div>
+            </div>
+
+        </div>
+
+
+
+        <script>
+            // 📌 12 ROUTE DATA
+            // 📌 12 ROUTE DATA
+            const routeInfo = {
+
+                sonmarg: {
+                    title: "Srinagar → Sonmarg Taxi",
+                    desc: "Safe & affordable taxi from Srinagar to Sonmarg",
+                    banner: "Ready to Explore The Beauty of Sonmarg?",
+                    whnum: "+919796666003",
+                    sedan: "From ₹2800",
+                    suv: "From ₹3700",
+                    tempo: "From ₹5500",
+                    urbania: "From ₹6000",
+                    bus: "From ₹8000",
+                    distance: "📍 Distance: ~80 km from Srinagar",
+                    time: "🕒 Travel Time: 2 – 2.5 hours",
+                    places: [
+                        "Thajiwas Glacier Trek",
+                        "Zero Point (Zoji La Top)",
+                        "Baltal Camping Point – Base for Amarnath",
+                        "Sindh River Valley Views"
+                    ],
+                    things: [
+                        "Horse Riding to Glacier",
+                        "Snow Activities at Zero Point",
+                        "Photography & River Views",
+                        "Refreshing Mountain Tea Stops"
+                    ],
+                    season: "April – October (Snow activities till May)",
+                    airportTxt: "Book your cab directly from Sheikh-ul-Alam International Airport (IXL) to your hotel in Sonmarg. Our driver will greet you at the airport arrival gate with a personalized placard, ensuring a smooth and comfortable transfer through the scenic Sindh Valley. **Start your journey in style with Moosa Transport.**",
+                    onewayTxt: "Ideal for travelers planning to stay overnight in Sonmarg or continue their journey towards Baltal or Leh. **Moosa Transport** offers a flexible one-way drop service with no hidden charges.",
+                    roundtripTxt: "Our most preferred option — covering your journey to Sonmarg, waiting time for sightseeing or leisure and return to Srinagar. **Moosa Transport** ensures you have a dedicated cab for the full day.",
+                    railwayTxt: "Book a comfortable cab from Srinagar Railway Station to Sonmarg. **Moosa Transport** drivers will be waiting at the station to receive you for a hassle-free drive."
+                },
+
+                gulmarg: {
+                    title: "Srinagar → Gulmarg Taxi",
+                    desc: "Comfortable journey from Srinagar to Gulmarg",
+                    banner: "Plan Your Gulmarg Trip Today!",
+                    whnum: "+919796666003",
+                    sedan: "From ₹2799",
+                    suv: "From ₹3800",
+                    tempo: "From ₹5500",
+                    urbania: "From ₹6000",
+                    bus: "From ₹8000",
+                    distance: "📍 Distance: ~50 km from Srinagar",
+                    time: "🕒 Travel Time: 1.5 – 2 hours",
+                    places: [
+                        "Gulmarg Gondola (Asia’s highest cable car)",
+                        "Khilanmarg Valley Viewpoint",
+                        "St. Mary’s Church",
+                        "Maharaja Palace",
+                        "Strawberry Valley"
+                    ],
+                    things: [
+                        "Gondola Cable Car Ride",
+                        "Skiing & Snowboarding (Winter)",
+                        "Horse Riding",
+                        "ATV & Snow Biking",
+                        "Photography"
+                    ],
+                    season: "All Year (Snow Adventure: Dec – Mar)",
+                    airportTxt: "Start your winter wonderland journey directly from Srinagar Airport. **Moosa Transport** provides hassle-free transfers to Gulmarg via the beautiful Tangmarg road. Chains available for snow driving when required.",
+                    onewayTxt: "Perfect if you have a multi-day stay booked at a Gulmarg hotel/resort. **Moosa Transport** drops you at your hotel lobby safely and efficiently.",
+                    roundtripTxt: "The best choice for day tourists. **Moosa Transport** drives you to Gulmarg, waits while you enjoy the Gondola ride, and brings you back to Srinagar by evening.",
+                    railwayTxt: "Direct pickup from Srinagar Railway Station to Gulmarg. Enjoy the scenic drive through pine forests with **Moosa Transport**'s experienced drivers."
+                },
+
+                pahalgam: {
+                    title: "Srinagar → Pahalgam Taxi",
+                    desc: "Affordable Taxi Service from Srinagar to Pahalgam",
+                    banner: "Travel to Pahalgam with Safety & Comfort",
+                    whnum: "+919796666003",
+                    sedan: "₹2800",
+                    suv: "₹3500",
+                    tempo: "₹5500",
+                    urbania: "₹6000",
+                    bus: "₹8000",
+                    distance: "📍 Distance: ~90 km from Srinagar",
+                    time: "🕒 Travel Time: 2.5 – 3 hours",
+                    places: [
+                        "Aru Valley",
+                        "Betaab Valley",
+                        "Chandanwari",
+                        "Lidder River Banks",
+                        "Golf Course"
+                    ],
+                    things: [
+                        "River Rafting",
+                        "Horse Riding",
+                        "Trekking to Green Meadows",
+                        "Photography",
+                        "Picnic by River"
+                    ],
+                    season: "March – October (Rafting in Summer)",
+                    airportTxt: "Direct transfer from Srinagar Airport to Pahalgam. **Moosa Transport** takes you through the famous Saffron fields of Pampore and Apple orchards of Anantnag.",
+                    onewayTxt: "Choose this for a leisure stay. **Moosa Transport** drops you at your hotel so you can explore Aru, Betaab, and Chandanwari valleys at your own pace.",
+                    roundtripTxt: "Ideal for a day trip. Depart Srinagar in the morning with **Moosa Transport**, enjoy rafting at Lidder, and return by nightfall.",
+                    railwayTxt: "Convenient pickup from Srinagar Railway Station (Nowgam). Avoid the hassle and drive straight to the Valley of Shepherds with **Moosa Transport**."
+                },
+
+                doodhpathri: {
+                    title: "Srinagar → Doodhpathri Taxi",
+                    desc: "Best Taxi Service to Doodhpathri Meadows",
+                    banner: "Plan Your Doodhpathri Ride!",
+                    whnum: "+919796666003",
+                    sedan: "₹2800",
+                    suv: "₹3500",
+                    tempo: "₹5500",
+                    urbania: "₹6000",
+                    bus: "₹8000",
+                    distance: "📍 Distance: ~45 km from Srinagar",
+                    time: "🕒 Travel Time: 1.5 – 2 hours",
+                    places: [
+                        "Tranquil Meadows & Pine Forest",
+                        "Shaliganga River Streams",
+                        "Tangnar Grasslands",
+                        "Pari Mahal View Point (Route)"
+                    ],
+                    things: [
+                        "Horse Riding to Hills",
+                        "River Stream Picnic",
+                        "Nature Walks",
+                        "Photography"
+                    ],
+                    season: "April – October",
+                    airportTxt: "We pick you up from the airport and drive you straight to the 'Valley of Milk'. **Moosa Transport** ensures a smooth ride via Budgam to the lush green meadows.",
+                    onewayTxt: "For those planning to camp or stay at the JKTDC huts. **Moosa Transport** provides a drop-off service with luggage assistance.",
+                    roundtripTxt: "Doodhpathri is an excellent day-trip destination. **Moosa Transport** stays with you while you enjoy the meadows and river, returning you to Srinagar comfortably.",
+                    railwayTxt: "Reliable taxi service from the railway station to Doodhpathri. Enjoy the countryside views with **Moosa Transport**."
+                },
+
+                yusmarg: {
+                    title: "Srinagar → Yusmarg Taxi",
+                    desc: "Affordable Trip to the Green Valleys of Yusmarg",
+                    banner: "Visit the Hidden Beauty of Yusmarg",
+                    whnum: "+919796666003",
+                    sedan: "₹2800",
+                    suv: "₹3500",
+                    tempo: "₹5500",
+                    urbania: "₹6000",
+                    bus: "₹8000",
+                    distance: "📍 Distance: ~50 km from Srinagar",
+                    time: "🕒 Travel Time: 2 hours",
+                    places: [
+                        "Trout Fishing Spots",
+                        "Doodh Ganga River",
+                        "Nilnag Lake (Short Trek)",
+                        "Sang-e-Safed Valley Trek"
+                    ],
+                    things: [
+                        "Light Hiking & Trekking",
+                        "Horse Riding",
+                        "Picnic Spots",
+                        "Photography"
+                    ],
+                    season: "May – October",
+                    airportTxt: "From the airport to the 'Meadow of Jesus'. **Moosa Transport** offers a scenic drive via Charar-i-Sharief, taking you away from the city crowds.",
+                    onewayTxt: "Best for travelers wishing to stay and trek to Nilnag. **Moosa Transport** drops you at the Yusmarg bowl.",
+                    roundtripTxt: "Perfect for a family picnic. **Moosa Transport** takes you there, lets you enjoy the pristine meadows, and drives you back.",
+                    railwayTxt: "Hassle-free transfer from the station to Yusmarg. **Moosa Transport** drivers know the best routes."
+                },
+
+                sinthan: {
+                    title: "Srinagar → Sinthan Top Taxi",
+                    desc: "Best Travel Option to Sinthan Top",
+                    banner: "Experience The Best Of Sinthan Top",
+                    whnum: "+919796666003",
+                    sedan: "₹3999",
+                    suv: "₹6500",
+                    tempo: "₹9000",
+                    urbania: "₹9500",
+                    bus: "₹12000",
+                    distance: "📍 Distance: ~138 km from Srinagar",
+                    time: "🕒 Travel Time: 4 – 4.5 hours",
+                    places: [
+                        "Spectacular Mountain Viewpoints",
+                        "Sinthan Pass Snow Belt",
+                        "Exploration Points on NH1-B"
+                    ],
+                    things: [
+                        "Snow Playing (Summer)",
+                        "Viewpoint Photography",
+                        "Off-road Adventure"
+                    ],
+                    season: "May – October (Snow remains until June)",
+                    airportTxt: "A long but rewarding drive from Srinagar Airport to Sinthan Top. **Moosa Transport** recommends our premium SUVs for this high-altitude journey.",
+                    onewayTxt: "If you are planning to cross over to Kishtwar. **Moosa Transport** provides a reliable one-way drop to the top.",
+                    roundtripTxt: "Experience 360-degree views of Kashmir. A full-day adventure where **Moosa Transport** takes you to the top and back.",
+                    railwayTxt: "Pickup from the station for an adventurous drive. Start your trip with **Moosa Transport**."
+                },
+
+                peergali: {
+                    title: "Srinagar → Peer Ki Gali Taxi",
+                    desc: "Travel through nature & mountains",
+                    banner: "Visit Peer Ki Gali With Comfort",
+                    whnum: "+919796666003",
+                    sedan: "₹4000",
+                    suv: "₹6500",
+                    tempo: "₹9000",
+                    urbania: "₹9500",
+                    bus: "₹12000",
+                    distance: "📍 Distance: ~88 km from Srinagar",
+                    time: "🕒 Travel Time: 3 hours",
+                    places: [
+                        "Peer Ki Gali Shrine",
+                        "Mughal Road Viewpoints",
+                        "Snow Walls in Early Summer"
+                    ],
+                    things: [
+                        "Photography",
+                        "Mountain Tea Stalls",
+                        "Nature Exploration"
+                    ],
+                    season: "May – October",
+                    airportTxt: "Travel via the historic Mughal Road from Srinagar Airport. **Moosa Transport** guides you through Shopian's apple orchards.",
+                    onewayTxt: "Ideal if you are traveling further to Poonch or Rajouri. **Moosa Transport** drops you safely at the pass.",
+                    roundtripTxt: "A historical and scenic day trip. **Moosa Transport** drives you to the Shrine and back by evening.",
+                    railwayTxt: "Cab service from the station to Peer Ki Gali. **Moosa Transport** offers reliable transport for this pass journey."
+                },
+
+                keran: {
+                    title: "Srinagar → Keran Valley Taxi",
+                    desc: "Taxi service for Keran border valley trip",
+                    banner: "Explore Mesmerising Keran Valley",
+                    whnum: "+919796666003",
+                    sedan: "₹4000",
+                    suv: "₹6500",
+                    tempo: "₹9000",
+                    urbania: "₹9500",
+                    bus: "₹12000",
+                    distance: "📍 Distance: ~110 km from Srinagar",
+                    time: "🕒 Travel Time: 4 – 5 hours",
+                    places: [
+                        "Kishenganga (Neelum) River Bank",
+                        "Border View Point",
+                        "Keran Meadows",
+                        "Traditional Wooden Houses"
+                    ],
+                    things: [
+                        "Border Valley Photography",
+                        "Local Tea Spots",
+                        "Nature Walks"
+                    ],
+                    season: "April – October",
+                    airportTxt: "A scenic drive from the airport to the border via Kupwara. **Moosa Transport** takes you to the untouched Keran valley.",
+                    onewayTxt: "Best for offbeat travelers staying in homestays. **Moosa Transport** provides a safe drop by the Kishenganga river.",
+                    roundtripTxt: "Explore the border charm of Keran in a day. **Moosa Transport** stays with you as you witness the unique culture.",
+                    railwayTxt: "Pickup from Srinagar station to the northern frontier. **Moosa Transport** drivers are well-versed with the routes."
+                },
+
+                gurez: {
+                    title: "Srinagar → Gurez Valley Taxi",
+                    desc: "Travel to the untouched heaven of Gurez",
+                    banner: "Gurez – The Hidden Paradise",
+                    whnum: "+919796666003",
+                    sedan: "₹6500",
+                    suv: "₹8500",
+                    tempo: "₹17000",
+                    urbania: "₹18000",
+                    bus: "₹22000",
+                    distance: "📍 Distance: ~125 km from Srinagar",
+                    time: "🕒 Travel Time: 5 – 6 hours",
+                    places: [
+                        "Habba Khatoon Peak",
+                        "Dawar Village",
+                        "Kishanganga River Valley",
+                        "Tulail Valley Extension"
+                    ],
+                    things: [
+                        "Camping",
+                        "Stargazing",
+                        "Nature & Photography",
+                        "Hiking Trails"
+                    ],
+                    season: "May – September",
+                    airportTxt: "Start your adventure to Gurez directly from the airport. **Moosa Transport** takes you across the Razdan Pass for breathtaking views.",
+                    onewayTxt: "Gurez demands time. **Moosa Transport** drops you at Dawar so you can explore Tulail at your own pace.",
+                    roundtripTxt: "We recommend at least a 2-day booking with **Moosa Transport** to truly enjoy the hospitality of Gurez.",
+                    railwayTxt: "We arrange your transport from the railway station to Gurez via Bandipora. **Moosa Transport** ensures a safe journey."
+                },
+
+                amritsar: {
+                    title: "Srinagar → Amritsar (Golden Temple)",
+                    desc: "Darshan at the sacred Golden Temple - Full comfort ride",
+                    banner: "Journey to the Golden Temple",
+                    whnum: "+919796666003",
+                    sedan: "₹16000",
+                    suv: "₹22000",
+                    tempo: "₹28000",
+                    urbania: "₹30000",
+                    bus: "₹35000",
+                    distance: "📍 Distance: ~430 km from Srinagar",
+                    time: "🕒 Travel Time: 10 – 11 hours",
+                    places: [
+                        "Golden Temple",
+                        "Jallianwala Bagh",
+                        "Wagah Border Ceremony",
+                        "Local Punjabi Market"
+                    ],
+                    things: [
+                        "Temple Darshan",
+                        "Heritage Walk",
+                        "Street Food Tasting"
+                    ],
+                    season: "All Year (Winter pleasant)",
+                    airportTxt: "Pick up from Srinagar Airport for an outstation trip. **Moosa Transport** ensures a comfortable long-distance drive to Amritsar.",
+                    onewayTxt: "A convenient option for dropping you at Amritsar. **Moosa Transport** drops you at your hotel or the temple.",
+                    roundtripTxt: "Pilgrimage tour package. **Moosa Transport** takes you for Darshan and Wagah Border, and brings you back.",
+                    railwayTxt: "Pickup from Srinagar station for a road trip to Punjab. Cross the tunnels with **Moosa Transport**."
+                },
+
+                katra: {
+                    title: "Srinagar → Katra (Vaishno Devi)",
+                    desc: "Blessed trip to Mata Vaishno Devi Temple",
+                    banner: "Pilgrimage to Vaishno Devi",
+                    whnum: "+919796666003",
+                    sedan: "₹3500",
+                    suv: "₹4500",
+                    tempo: "₹6500",
+                    urbania: "₹7000",
+                    bus: "₹10000",
+                    distance: "📍 Distance: ~240 km from Srinagar",
+                    time: "🕒 Travel Time: 6 – 7 hours",
+                    places: [
+                        "Katra Market",
+                        "Banganga Start Point",
+                        "Ardhkuwari Temple"
+                    ],
+                    things: [
+                        "Pilgrimage Trek",
+                        "Ropeway Ride",
+                        "Shopping & Food"
+                    ],
+                    season: "All Year",
+                    airportTxt: "Direct transfer from Srinagar Airport to Katra. Start your Yatra with **Moosa Transport**'s hassle-free ride.",
+                    onewayTxt: "We drop you at your hotel in Katra or the Yatra counter. **Moosa Transport** ensures seamless connectivity.",
+                    roundtripTxt: "Complete pilgrimage package. **Moosa Transport** drives you to Katra, waits for your return, and brings you back.",
+                    railwayTxt: "Pickup from Srinagar station for the holy journey. **Moosa Transport** drives you through the beautiful Jammu division."
+                },
+
+                leh: {
+                    title: "Srinagar → Leh Taxi",
+                    desc: "Via Kargil Mountain Highway",
+                    banner: "Adventure Trip to Leh",
+                    whnum: "+919796666003",
+                    sedan: "₹16000",
+                    suv: "₹24000",
+                    tempo: "₹36000",
+                    urbania: "₹38000",
+                    bus: "₹40000",
+                    distance: "📍 Distance: ~420 km from Srinagar",
+                    time: "🕒 Travel Time: 12 – 14 hours (Break recommended)",
+                    places: [
+                        "Sonamarg",
+                        "Drass War Memorial",
+                        "Kargil Town",
+                        "Namika La & Fotu La Passes",
+                        "Lamayuru Moonland"
+                    ],
+                    things: [
+                        "High Altitude Road Adventure",
+                        "Photography Stops",
+                        "War Memorial Visit"
+                    ],
+                    season: "June – October",
+                    airportTxt: "The ultimate road trip starts from Srinagar Airport. **Moosa Transport** drives you via Sonamarg and Kargil to Leh.",
+                    onewayTxt: "The classic Srinagar-Leh highway run. **Moosa Transport** drops you at your Leh hotel after a spectacular journey.",
+                    roundtripTxt: "Full circuit tour. **Moosa Transport** provides a dedicated vehicle for your entire trip - Srinagar to Leh, Nubra, Pangong, and back.",
+                    railwayTxt: "Pickup from the station for the Ladakh expedition. Prepare for the adventure with **Moosa Transport**."
+                },
+
+                airport: {
+                    title: "Srinagar Airport Taxi",
+                    desc: "24×7 Pickup & Drop Taxi",
+                    banner: "Book Airport Transfers Instantly",
+                    whnum: "+919796666003",
+                    sedan: "₹900",
+                    suv: "₹1500",
+                    tempo: "₹2500",
+                    urbania: "₹3000",
+                    bus: "₹6000",
+                    distance: "📍 From Anywhere in Srinagar",
+                    time: "🕒 Travel Time: 20 – 45 min depending on location",
+                    places: [
+                        "Direct door-to-door pick & drop"
+                    ],
+                    things: [
+                        "Flight On-time Pickup",
+                        "Luggage Handling"
+                    ],
+                    season: "All Year",
+                    airportTxt: "We offer prompt pickup and drop services. **Moosa Transport** tracks flights to ensure on-time service.",
+                    onewayTxt: "Simply need a drop? **Moosa Transport** offers fixed-rate transfers to any part of Srinagar.",
+                    roundtripTxt: "N/A - Usually single transfers.",
+                    railwayTxt: "Connecting flights? **Moosa Transport** transfers you quickly between the Airport and Railway station."
+                },
+
+                railway: {
+                    title: "Srinagar Railway Station Taxi",
+                    desc: "Comfortable pickup & drop",
+                    banner: "Railway Station Transport Made Easy",
+                    whnum: "+919796666003",
+                    sedan: "₹1200",
+                    suv: "₹2000",
+                    tempo: "₹3500",
+                    urbania: "₹4000",
+                    bus: "₹5000",
+                    distance: "📍 Awantipora / Nowgam depending on location",
+                    time: "🕒 Travel Time: 30 – 60 min",
+                    places: [
+                        "Direct pick & drop"
+                    ],
+                    things: [
+                        "Comfort Travel",
+                        "Luggage Support"
+                    ],
+                    season: "All Year",
+                    airportTxt: "Catching a flight? **Moosa Transport** ensures you reach the airport on time from the railway station.",
+                    onewayTxt: "Arriving or departing? **Moosa Transport** connects the railway station to any hotel or houseboat in Kashmir.",
+                    roundtripTxt: "N/A - Usually single transfers.",
+                    railwayTxt: "We serve both Nowgam and Awantipora stations. Trust **Moosa Transport** for a safe welcome to the valley."
+                }
+
+            }; // ← IMPORTANT: closes routeInfo
+
+
+            // Read URL
+            const param = new URLSearchParams(window.location.search).get("route");
+            const data = routeInfo[param] || routeInfo.sonmarg; // Assuming 'sonmarg' is a default route defined elsewhere in routeInfo
+
+            // Insert Data
+            document.getElementById("route-title").innerText = data.title;
+            document.getElementById("route-desc").innerText = data.desc;
+            document.getElementById("route-banner-text").innerText = data.banner;
+            document.getElementById("book-whatsapp").href = `https://wa.me/${data.whnum}?text=Hi! I want to book a taxi for ${data.title}`;
+            document.getElementById("sedan-price").innerText = data.sedan;
+            document.getElementById("suv-price").innerText = data.suv;
+            document.getElementById("tempo-price").innerText = data.tempo;
+            document.getElementById("urbania-price").innerText = data.urbania;
+            document.getElementById("bus-price").innerText = data.bus;
+            document.getElementById("book-sedan").href = document.getElementById("book-whatsapp").href;
+            document.getElementById("book-suv").href = document.getElementById("book-whatsapp").href;
+            document.getElementById("book-tempo").href = document.getElementById("book-whatsapp").href;
+            document.getElementById("book-bus").href = document.getElementById("book-whatsapp").href;
+            document.getElementById("book-urbania").href = document.getElementById("book-whatsapp").href;
+
+
+            // Insert Extra Route Info
+            document.getElementById("route-distance").innerText = data.distance;
+            document.getElementById("route-time").innerText = data.time;
+            document.getElementById("route-season").innerText = data.season;
+
+            // Insert Travel Options
+            if (data.airportTxt) {
+                const travelOptions = document.getElementById("travel-options-container");
+                const titleDest = data.title.split('→')[1] ? data.title.split('→')[1].trim().replace(" Taxi", "") : data.title;
+
+                travelOptions.innerHTML = `
+        <h5 class="fw-bold mt-5 mb-4" style="text-align:center;">Travel Options with Moosa Transport</h5>
+        <div class="travel-options-grid">
+            
+            <!-- Airport Card -->
+            <div class="travel-card">
+                <div class="travel-icon"><i class="fas fa-plane-arrival"></i></div>
+                <h6>Airport Transfer</h6>
+                <p><strong>Srinagar Airport to ${titleDest}:</strong> <br>${data.airportTxt}</p>
+            </div>
+
+            <!-- One Way Card -->
+            <div class="travel-card">
+                <div class="travel-icon"><i class="fas fa-route"></i></div>
+                <h6>One Way Drop</h6>
+                <p><strong>Srinagar to ${titleDest}:</strong> <br>${data.onewayTxt}</p>
+            </div>
+
+            <!-- Round Trip Card -->
+            <div class="travel-card">
+                <div class="travel-icon"><i class="fas fa-sync-alt"></i></div>
+                <h6>Round Trip</h6>
+                <p><strong>Detailed Day Tour:</strong> <br>${data.roundtripTxt}</p>
+            </div>
+
+            <!-- Railway Card -->
+            <div class="travel-card">
+                <div class="travel-icon"><i class="fas fa-train"></i></div>
+                <h6>Railway Station</h6>
+                <p><strong>Station to ${titleDest}:</strong> <br>${data.railwayTxt}</p>
+            </div>
+
+        </div>
+    `;
+            }
+
+            // Create list items dynamically
+            function fillList(id, items) {
+                const ul = document.getElementById(id);
+                ul.innerHTML = "";
+                items.forEach(i => {
+                    let li = document.createElement("li");
+                    li.textContent = i;
+                    ul.appendChild(li);
+                });
+            }
+            fillList("route-places", data.places);
+            fillList("route-things", data.things);
+
+        </script>
+</body>
+
+</html>

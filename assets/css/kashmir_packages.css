@@ -1,0 +1,136 @@
+/* ====================================
+   Top Selling Kashmir Packages CSS
+==================================== */
+.kashmir-packages-section {
+    position: relative;
+    z-index: 1;
+}
+
+.package-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eee;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    border-color: #c4001d;
+}
+
+.package-header {
+    background: #2b2b2b;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.special-deal {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    background: #c4001d;
+    /* Theme red */
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.duration {
+    font-size: 13px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.package-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.package-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.package-price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 15px;
+}
+
+.package-price h3 {
+    font-size: 24px;
+    color: #c4001d;
+    font-weight: 700;
+    margin: 0;
+}
+
+.package-price span {
+    font-size: 13px;
+    color: #777;
+    font-weight: 400;
+}
+
+.package-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.package-icons i {
+    font-size: 16px;
+    color: #555;
+    background: #f4f5f8;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.package-card:hover .package-icons i {
+    background: #c4001d;
+    color: #fff;
+}
+
+.package-inclusions {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px 0;
+    flex-grow: 1;
+}
+
+.package-inclusions li {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.5;
+}
+
+.package-inclusions li i {
+    color: #c4001d;
+    font-size: 12px;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* Modal CSS */
