@@ -370,6 +370,12 @@
         position: relative;
     }
 
+    .contact-card {
+        max-width: 100% !important;
+        padding: 20px !important;
+        margin-top: 0 !important;
+    }
+
     .direction-btn {
         margin-bottom: 30px;
         display: inline-block;

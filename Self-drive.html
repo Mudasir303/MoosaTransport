@@ -227,28 +227,54 @@
         /* ==============================
    RESPONSIVE FIXES
 ================================= */
-        @media(max-width: 768px) {
+
+        @media(max-width: 991px) {
+            .selfdrive-title-section {
+                padding: 130px 0 30px;
+            }
+
             .selfdrive-title-section h1 {
-                font-size: 32px;
+                font-size: 36px;
+            }
+
+            .selfdrive-intro .col-lg-6 {
+                text-align: center;
+                /* Center align on tablet/mobile for better balance */
+            }
+
+            .selfdrive-intro .d-flex {
+                justify-content: center;
+                /* Center buttons */
             }
         }
 
         @media(max-width: 768px) {
             .selfdrive-title-section {
-                padding: 90px 0 10px;
+                padding: 110px 0 20px;
             }
 
             .fixed_header .selfdrive-title-section {
-                padding-top: 120px;
+                padding-top: 130px;
+            }
+
+            .selfdrive-title-section h1 {
+                font-size: 28px;
+            }
+
+            .selfdrive-title-section p {
+                font-size: 15px;
+                padding: 0 15px;
+            }
+
+            .selfdrive-intro {
+                padding: 0 0 40px;
+            }
+
+            .selfdrive-intro h2 {
+                font-size: 24px;
             }
         }
 
-        .selfdrive-intro {
-            position: relative;
-            background: #000;
-            padding: 0 0 50px;
-            /* Earlier 80px */
-        }
 
         /* Make all text white inside black title section */
         .selfdrive-title-section *,
@@ -260,15 +286,7 @@
             color: #ffffff !important;
         }
 
-        /* Make all text white inside intro black overlay section */
-        .selfdrive-intro *,
-        .selfdrive-intro p,
-        .selfdrive-intro h1,
-        .selfdrive-intro h2,
-        .selfdrive-intro h3,
-        .selfdrive-intro a {
-            color: #ffffff !important;
-        }
+
 
         /* Prevent WhatsApp phone number going fully white */
         .selfdrive-intro a.text-danger {

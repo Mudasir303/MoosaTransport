@@ -1097,6 +1097,7 @@ p.single-featured-car-text {
     font-weight: 600;
     font-family: var(--primary-font);
 }
+
 .works-process-block-title1 {
     font-size: 24px;
     line-height: 36px;
@@ -4375,9 +4376,9 @@ h4.contact-info-title {
     border-color: var(--theme-color);
 }
 
-.contact-section .btn-style-five {
+/* .contact-section .btn-style-five {
     padding: 15px 30px;
-}
+} */
 
 .error-container-outer h1 {
     font-size: 44px;
@@ -6979,69 +6980,77 @@ button.btn-dark:hover {
 
 /* Main Contact Card */
 .contact-card {
-    max-width: 900px;
+    max-width: 90%;
     margin: 30px auto 0;
     padding: 35px 40px;
     background: #ffffff;
-    border-radius: 18px;
+    border-radius: 20px;
+    /* Clean, modern border */
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    /* Soft, deep shadow for lift */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
 
-    /* Elegant visible border */
-    border: 2px solid #e3e6ec;
-
-    /* Soft professional shadow */
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+/* Form Labels */
+.contact-card label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 8px;
+    display: block;
+    letter-spacing: 0.5px;
 }
 
 /* Input fields styling */
-.contact-card input,
-.contact-card textarea {
+.contact-card input {
     width: 100%;
-    padding: 14px 16px;
+    padding: 12px 20px;
+    height: 55px;
+    /* Taller, more comfortable hit area */
     font-size: 15px;
-    border-radius: 10px;
-    border: 1.8px solid #d5d9e3;
-    background-color: #fafbfc;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    background-color: #f3f4f6;
+    color: #333;
     transition: all 0.3s ease;
-    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.contact-card input::placeholder {
+    color: #aaa;
+    font-weight: 400;
 }
 
 /* Focus effect */
-.contact-card input:focus,
-.contact-card textarea:focus {
-    border-color: #ff2c3b;
+.contact-card input:focus {
     background-color: #ffffff;
-    box-shadow: 0 0 0 2px rgba(255, 44, 59, 0.08);
+    border-color: #ff2c3b;
+    box-shadow: 0 4px 15px rgba(255, 44, 59, 0.15);
     outline: none;
-}
-
-/* Textarea height */
-.contact-card textarea {
-    height: 140px;
-    resize: none;
-}
-
-/* Checkbox spacing */
-.contact-card .check-box {
-    margin: 15px 0 20px;
-    font-size: 14px;
-    color: #444;
 }
 
 /* Button styling */
 .btn-style-five {
-    background: #000;
+    width: 100%;
+    height: 55px;
+    background: linear-gradient(135deg, #ff2c3b 0%, #d1001b 100%);
     color: #fff;
-    padding: 13px 38px;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: 500;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
     border: none;
-    transition: 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(212, 0, 27, 0.3);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
 .btn-style-five:hover {
-    background: #ff2c3b;
-    transform: translateY(-1px);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(212, 0, 27, 0.4);
+    background: linear-gradient(135deg, #ff4d5a 0%, #e6001e 100%);
 }
 
 /* Reduce space below the Sub Title */
@@ -7446,5 +7455,143 @@ footer {
     .boxed_wrapper {
         padding-top: 0 !important;
         margin-top: 0 !important;
+    }
+}
+
+/* Contact Section Styling */
+.contact-section {
+    position: relative;
+    z-index: 10;
+}
+
+.contact-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+/* Tighter spacing for contact form columns */
+.contact-card .row {
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.contact-card .col-lg-3,
+.contact-card .col-md-6,
+.contact-card .col-sm-12 {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.dark-bg .contact-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.contact-card .form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+    color: #1a1a1a;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dark-bg .contact-card .form-group label {
+    color: #ffffff;
+}
+
+.contact-card .form-group input {
+    height: 55px;
+    border-radius: 8px;
+    background: #f4f4f4;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    width: 100%;
+    color: #1a1a1a;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.contact-card .form-group input:focus {
+    border-color: var(--theme-color);
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    outline: none;
+}
+
+.dark-bg .contact-card .form-group input {
+    background: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dark-bg .contact-card .form-group input:focus {
+    background: #333;
+    border-color: var(--theme-color);
+}
+
+.contact-card .form-group input::placeholder {
+    color: #888;
+}
+
+/* Button Style Five */
+.btn-style-five {
+    position: relative;
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    line-height: 55px;
+    /* Match input height */
+    color: #ffffff;
+    padding: 0 30px;
+    font-weight: 600;
+    border-radius: 8px;
+    background-color: var(--theme-color);
+    text-align: center;
+    transition: all 500ms ease;
+    z-index: 1;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    height: 55px;
+    /* Explicit height */
+    margin-top: 0;
+    /* Align with inputs better since they have labels */
+}
+
+/* On mobile/tablet where alignment breaks, remove top margin overlap */
+@media (max-width: 991px) {
+    .btn-style-five {
+        margin-top: 0;
+    }
+}
+
+.btn-style-five:hover {
+    background-color: #ffffff;
+    color: var(--theme-color);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 991px) {
+    .contact-card {
+        padding: 20px;
+        margin-top: 20px;
+        /* Gap from element above if needed */
+    }
+
+    .contact-card .form-group {
+        margin-bottom: 20px !important;
+    }
+
+    .contact-card .form-group:last-child {
+        margin-bottom: 0 !important;
     }
 }
